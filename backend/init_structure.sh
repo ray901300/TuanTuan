@@ -1,0 +1,10 @@
+# 後端初始化
+touch app/__init__.py
+touch app/common/__init__.py
+touch app/modules/__init__.py
+touch app/modules/auth/__init__.py
+touch app/modules/users/__init__.py
+touch app/modules/groups/__init__.py
+touch app/modules/transactions/__init__.py
+touch app/modules/splits/__init__.py
+touch app/modules/settlements/__init__.py
